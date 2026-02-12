@@ -1,0 +1,2 @@
+# AppDuaAngka
+Latihan 1 - MUHAMMAD FAQIH ALMADANI (2310010508)
